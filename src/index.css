@@ -1,0 +1,21 @@
+body {
+  background-color: #f4f5f7;
+}
+
+.movie-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2) !important;
+}
+
+.movie-card img {
+  height: 330px;
+  object-fit: cover;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+}

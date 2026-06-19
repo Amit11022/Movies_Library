@@ -1,0 +1,134 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Galactic Drift",
+      "poster": "https://placehold.co/500x750/1a1a2e/ffffff?text=Galactic+Drift",
+      "overview": "A lone pilot navigates a derelict fleet to save the last human colony from collapse.",
+      "genres": ["Sci-Fi", "Adventure"],
+      "release_date": "2023-05-12",
+      "vote_average": 7.8,
+      "runtime": 128,
+      "popularity": 92,
+      "languages": ["English", "French"],
+      "cast": [
+        { "name": "Lena Frost", "character": "Captain Mira Solis", "photo": "https://placehold.co/200x300?text=Lena" },
+        { "name": "Daniel Kross", "character": "Engineer Tobin", "photo": "https://placehold.co/200x300?text=Daniel" },
+        { "name": "Aiko Hamasaki", "character": "Dr. Renn", "photo": "https://placehold.co/200x300?text=Aiko" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Quiet Streets",
+      "poster": "https://placehold.co/500x750/2e1a1a/ffffff?text=Quiet+Streets",
+      "overview": "A retired detective is pulled back into the city's underworld after one final case turns personal.",
+      "genres": ["Crime", "Drama"],
+      "release_date": "2022-09-30",
+      "vote_average": 8.1,
+      "runtime": 114,
+      "popularity": 87,
+      "languages": ["English"],
+      "cast": [
+        { "name": "Marcus Reed", "character": "Det. Sam Aldous", "photo": "https://placehold.co/200x300?text=Marcus" },
+        { "name": "Priya Nair", "character": "Officer Lin", "photo": "https://placehold.co/200x300?text=Priya" }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Last Orchard",
+      "poster": "https://placehold.co/500x750/1a2e1a/ffffff?text=The+Last+Orchard",
+      "overview": "A family fights to save their failing orchard during a once-in-a-century drought.",
+      "genres": ["Drama", "Family"],
+      "release_date": "2021-04-18",
+      "vote_average": 7.3,
+      "runtime": 102,
+      "popularity": 65,
+      "languages": ["English", "Spanish"],
+      "cast": [
+        { "name": "Helena Ortiz", "character": "Maria Castillo", "photo": "https://placehold.co/200x300?text=Helena" },
+        { "name": "Tomas Reyes", "character": "Diego Castillo", "photo": "https://placehold.co/200x300?text=Tomas" }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Neon Static",
+      "poster": "https://placehold.co/500x750/1a1a1a/00ffcc?text=Neon+Static",
+      "overview": "In a city ruled by rogue AI, a hacker uncovers a conspiracy that could rewrite reality itself.",
+      "genres": ["Sci-Fi", "Thriller"],
+      "release_date": "2024-02-09",
+      "vote_average": 8.5,
+      "runtime": 121,
+      "popularity": 98,
+      "languages": ["English", "Japanese"],
+      "cast": [
+        { "name": "Zoe Park", "character": "Kira Vance", "photo": "https://placehold.co/200x300?text=Zoe" },
+        { "name": "Idris Whitlock", "character": "Marcus Doyle", "photo": "https://placehold.co/200x300?text=Idris" },
+        { "name": "Sana Malik", "character": "ORACLE (voice)", "photo": "https://placehold.co/200x300?text=Sana" }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Paper Lanterns",
+      "poster": "https://placehold.co/500x750/2e2a1a/ffffff?text=Paper+Lanterns",
+      "overview": "Two estranged sisters reunite for a festival that forces them to confront a childhood secret.",
+      "genres": ["Drama", "Romance"],
+      "release_date": "2020-11-05",
+      "vote_average": 7.0,
+      "runtime": 109,
+      "popularity": 54,
+      "languages": ["English", "Mandarin"],
+      "cast": [
+        { "name": "Mei Lin Chao", "character": "Anna Wu", "photo": "https://placehold.co/200x300?text=Mei" },
+        { "name": "Grace Tanaka", "character": "Julie Wu", "photo": "https://placehold.co/200x300?text=Grace" }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Ironclad Horizon",
+      "poster": "https://placehold.co/500x750/3a1a1a/ffffff?text=Ironclad+Horizon",
+      "overview": "A mercenary crew takes on one last job aboard a war-torn battleship adrift at sea.",
+      "genres": ["Action", "War"],
+      "release_date": "2023-08-22",
+      "vote_average": 7.6,
+      "runtime": 135,
+      "popularity": 81,
+      "languages": ["English"],
+      "cast": [
+        { "name": "Jonah Atlas", "character": "Captain Reyes", "photo": "https://placehold.co/200x300?text=Jonah" },
+        { "name": "Nadia Okafor", "character": "Lt. Brooks", "photo": "https://placehold.co/200x300?text=Nadia" }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Glasshouse",
+      "poster": "https://placehold.co/500x750/1a2a3a/ffffff?text=Glasshouse",
+      "overview": "A psychological thriller about a therapist who becomes obsessed with one of her patients' secrets.",
+      "genres": ["Thriller", "Mystery"],
+      "release_date": "2022-03-14",
+      "vote_average": 7.9,
+      "runtime": 118,
+      "popularity": 73,
+      "languages": ["English", "German"],
+      "cast": [
+        { "name": "Eleanor Voss", "character": "Dr. Claire Bennett", "photo": "https://placehold.co/200x300?text=Eleanor" },
+        { "name": "Felix Bauer", "character": "Patient X", "photo": "https://placehold.co/200x300?text=Felix" }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Sundown Carnival",
+      "poster": "https://placehold.co/500x750/3a2a1a/ffffff?text=Sundown+Carnival",
+      "overview": "A traveling carnival hides a dark secret that only one curious teenager dares to uncover.",
+      "genres": ["Horror", "Mystery"],
+      "release_date": "2021-10-01",
+      "vote_average": 6.8,
+      "runtime": 97,
+      "popularity": 60,
+      "languages": ["English"],
+      "cast": [
+        { "name": "Ruby Sinclair", "character": "Ellie Marsh", "photo": "https://placehold.co/200x300?text=Ruby" },
+        { "name": "Oscar Lund", "character": "The Ringmaster", "photo": "https://placehold.co/200x300?text=Oscar" }
+      ]
+    }
+  ]
+}
