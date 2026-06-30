@@ -11,7 +11,7 @@ import axios from "axios";
 // ============================================
 
 // Base URL for OMDb API (from environment variables or default)
-const OMDB_BASE_URL = process.env.REACT_APP_OMDB_BASE_URL || "http://www.omdbapi.com";
+const OMDB_BASE_URL = process.env.REACT_APP_OMDB_BASE_URL || "https://www.omdbapi.com";
 
 // API Key for OMDb API (loaded from .env.local file)
 const OMDB_API_KEY = process.env.REACT_APP_OMDB_API_KEY;
